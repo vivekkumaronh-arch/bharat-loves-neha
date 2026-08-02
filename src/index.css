@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-kalam {
+    font-family: 'Kalam', cursive, sans-serif;
+  }
+  .font-tiro {
+    font-family: 'Tiro Devanagari Hindi', serif;
+  }
+  .font-rozha {
+    font-family: 'Rozha One', serif;
+  }
+  .font-yatra {
+    font-family: 'Yatra One', cursive;
+  }
+  .font-cinzel {
+    font-family: 'Cinzel', serif;
+  }
+  .font-playfair {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-dancing {
+    font-family: 'Dancing Script', cursive;
+  }
+}
+
+/* Custom background parchment paper effect */
+.parchment-bg {
+  background-color: #fbf7ee;
+  background-image: 
+    radial-gradient(#e5d9c5 1px, transparent 1px),
+    radial-gradient(#d3c2a9 1px, #fbf7ee 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+  box-shadow: 
+    inset 0 0 60px rgba(139, 90, 43, 0.12),
+    0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.aged-paper-border {
+  border: 1px solid rgba(183, 110, 121, 0.2);
+  outline: 8px solid rgba(251, 247, 238, 0.5);
+  box-shadow: 
+    0 0 0 1px rgba(212, 175, 55, 0.3),
+    0 15px 35px -5px rgba(0, 0, 0, 0.4),
+    inset 0 0 40px rgba(183, 110, 121, 0.08);
+}
+
+/* Luxury Stationery Handmade Paper Effect */
+.luxury-stationery {
+  background-color: #fbf7ee;
+  background-image: 
+    radial-gradient(ellipse at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 60%),
+    radial-gradient(ellipse at 90% 80%, rgba(183, 110, 121, 0.06) 0%, transparent 60%),
+    radial-gradient(#e2d5c3 0.8px, transparent 0.8px),
+    radial-gradient(#cfbeaa 0.8px, #fbf7ee 0.8px);
+  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+  background-position: 0 0, 0 0, 0 0, 16px 16px;
+  box-shadow: 
+    inset 0 0 80px rgba(139, 90, 43, 0.08),
+    inset 0 0 15px rgba(183, 110, 121, 0.05),
+    0 30px 60px -12px rgba(0, 0, 0, 0.55),
+    0 18px 36px -18px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(183, 110, 121, 0.25);
+  position: relative;
+}
+
+/* Paper Horizontal Crease/Fold line */
+.paper-crease {
+  position: absolute;
+  top: 38%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(139, 90, 43, 0.1) 20%, rgba(139, 90, 43, 0.15) 50%, rgba(139, 90, 43, 0.1) 80%, transparent 100%);
+  box-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+  pointer-events: none;
+}
+
+/* Deckled Torn Edge Polygon */
+.deckled-border {
+  clip-path: polygon(
+    0% 0.5%, 2% 0%, 5% 0.8%, 8% 0.1%, 12% 0.6%, 16% 0%, 20% 0.7%, 25% 0.2%, 30% 0.6%, 35% 0.1%, 40% 0.8%, 45% 0.2%, 50% 0.7%, 55% 0.1%, 60% 0.6%, 65% 0.2%, 70% 0.8%, 75% 0.1%, 80% 0.6%, 85% 0%, 90% 0.7%, 95% 0.2%, 100% 0.5%,
+    99.6% 5%, 100% 12%, 99.4% 20%, 99.8% 28%, 99.3% 36%, 100% 45%, 99.5% 55%, 99.9% 65%, 99.3% 75%, 99.8% 85%, 99.4% 95%, 100% 100%,
+    98% 99.3%, 92% 99.8%, 86% 99.2%, 80% 99.7%, 74% 99.1%, 68% 99.8%, 62% 99.3%, 56% 99.9%, 50% 99.2%, 44% 99.7%, 38% 99.1%, 32% 99.8%, 26% 99.2%, 20% 99.7%, 14% 99.1%, 8% 99.8%, 2% 99.3%, 0% 100%,
+    0.4% 94%, 0% 86%, 0.6% 78%, 0.1% 70%, 0.7% 60%, 0.2% 50%, 0.6% 40%, 0.1% 30%, 0.5% 20%, 0% 10%
+  );
+}
+
+/* Handwritten Underline */
+.handwritten-underline {
+  background-image: linear-gradient(120deg, rgba(183, 110, 121, 0.4) 0%, rgba(139, 38, 62, 0.4) 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 2px;
+  background-position: 0 100%;
+}
+
+/* Ink Blot Smudge */
+.ink-blot-dot {
+  width: 4px;
+  height: 4px;
+  background-color: rgba(60, 40, 60, 0.25);
+  border-radius: 50%;
+  filter: blur(0.5px);
+  display: inline-block;
+}
+
+/* Wax Seal styling */
+.wax-seal {
+  background: radial-gradient(circle at 30% 30%, #c83759 0%, #9e1f3b 50%, #5e0e20 100%);
+  box-shadow: 
+    0 4px 15px rgba(158, 31, 59, 0.5),
+    inset 0 2px 4px rgba(255, 255, 255, 0.3),
+    inset 0 -3px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0d15;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a2238;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b76e79;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.3), 0 0 30px rgba(183, 110, 121, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.6), 0 0 50px rgba(183, 110, 121, 0.4);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+/* Gold Text Gradient */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 50%, #aa7c11 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-rose-gold {
+  color: #b76e79;
+}
+

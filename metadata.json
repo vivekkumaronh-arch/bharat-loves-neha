@@ -1,0 +1,6 @@
+{
+  "name": "Bharat & Neha - A Love Letter",
+  "description": "An intimate, interactive digital love letter written in Hindi by Bharat for his wife Neha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
